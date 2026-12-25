@@ -9,7 +9,7 @@
   },
   "routes": [
     {
-      "src": "/index\\.php",
+      "src": "^/(index\\.php)?$",
       "dest": "/api/index.php"
     },
     {
